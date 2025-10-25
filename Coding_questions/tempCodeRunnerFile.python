@@ -1,0 +1,4 @@
+if Character == new_character:
+    print(f'{Character} is a palindrome')
+else:
+    print(f'{Character} is not a palindrome')
