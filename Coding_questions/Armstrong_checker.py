@@ -9,4 +9,3 @@ print(armstrong_checker(153))
 
 
 
-#Checking the changes from the vs code to git 
